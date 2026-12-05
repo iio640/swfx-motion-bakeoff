@@ -1,0 +1,14 @@
+{
+  "name": "swfx-motion-bakeoff-hyperframes",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "preview": "npx hyperframes preview",
+    "render": "npx hyperframes render"
+  },
+  "dependencies": {
+    "hyperframes": "^0.9.95",
+    "gsap": "^3.15.1"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+out/
+dist/
+.cache/
+.remotion/
+.hyperframes/
+__pycache__/
+*.pyc
+.venv/
+venv/
+media/
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
